@@ -182,13 +182,13 @@
 <p class="home-welcome">「<span id="welcome-text"></span><span class="welcome-cursor"></span>」</p>
 
 <div class="home-icon-row">
-  <a class="home-icon-item" href="course/">
+  <a class="home-icon-item" href="popsci/">
     <span class="star-shape"></span>
-    <span class="home-icon-label">Notes</span>
+    <span class="home-icon-label">Science</span>
   </a>
-  <a class="home-icon-item" href="life/">
+  <a class="home-icon-item" href="stories/">
     <span class="star-shape"></span>
-    <span class="home-icon-label">Life</span>
+    <span class="home-icon-label">Stories</span>
   </a>
   <a class="home-icon-item" href="friends/">
     <span class="star-shape"></span>
